@@ -1,0 +1,8 @@
+@font-face {
+    font-family: "minhaFontebold";
+    src: url(./assets/Fonts/Metropolis-ExtraBold.otf);
+}
+ 
+body{
+        background-color: #B7DFFF;
+}

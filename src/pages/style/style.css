@@ -1,0 +1,32 @@
+.notFoud{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+
+}
+.notFoud>img{
+    width: 380px;
+    height: 399px;
+}
+
+.notFoud span{
+    color: #000000;
+    font-family: "minhaFontebold" ;
+    font-size: 64px;
+    font-weight: 800;
+    font-style: normal;
+    line-height: normal;
+}
+
+
+.notFoud>Link>img {
+    width: 35px;
+    height: 35px;
+}
+
+img{
+    width: 35px;
+    height: 35px;
+}
